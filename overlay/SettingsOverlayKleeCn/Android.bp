@@ -1,0 +1,10 @@
+//
+// Copyright (C) 2026 Edith AOSP
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "SettingsOverlayKleeCn",
+    product_specific: true,
+}

@@ -343,6 +343,8 @@ PRODUCT_PACKAGES += \
     CarrierConfigOverlayKlee \
     FrameworksResOverlayKlee \
     NfcOverlayKlee \
+    SettingsOverlayKlee \
+    SettingsOverlayKleeCn \
     SettingsResOverlayKlee \
     SettingsProviderOverlayKlee \
     SystemUIOverlayKlee \
